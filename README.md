@@ -24,7 +24,7 @@ Then `find_model("barrel_explosive")` finds it. So that whoever installs yours g
 
 ## Getting it
 
-Whatever needs it brings it along. Alone, it comes with `install dawsonfrakes/explosives` in the console of the game. With git:
+Whatever needs it brings it along. Alone, it comes with `install dawsonfrakes/explosives` in the console of the game. With git, in `%LOCALAPPDATA%\Gbox`, or in `~/.local/share/Gbox` on Linux:
 
     git clone https://github.com/dawsonfrakes/explosives mounts/dawsonfrakes/explosives
 
