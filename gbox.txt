@@ -1,0 +1,5 @@
+kind mount
+name Explosives
+about A barrel that blows up, with its pieces, its fire and its sounds
+license MIT
+version 1
